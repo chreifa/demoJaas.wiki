@@ -1,0 +1,2 @@
+Toute application web doit assurer l’intégrité, la confidentialité et la disponibilité de l’information. La sécurité des systèmes d'information a pour but généralement à garantir les droits d'accès aux données et ressources d'un système, en mettant en place des mécanismes d'authentification et de contrôle. Ces mécanismes permettent d'assurer que les utilisateurs des dites ressources possèdent uniquement les droits qui leurs ont été octroyés.   
+
